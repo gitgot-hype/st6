@@ -78,30 +78,49 @@
 	<div id="contents">
       <!-- 여기서 작엄을 시작 -->
 			 <!-- 0515 추가 -->
-			 <link rel="stylesheet" href="/baefolder/css/ub-variables.css">
-			 <link rel="stylesheet" href="/baefolder/css/ub-grid-system.css">
+			 <link rel="stylesheet" href="/myfolder/css/ub-variables.css">
+			 <link rel="stylesheet" href="/myfolder/css/ub-grid-system.css">
 			 
-			 <link rel="stylesheet" href="/baefolder/css/mystyle.css">
+			 <link rel="stylesheet" href="/myfolder/css/mystyle.css">
+			 <!--@css(/myfolder/css/ub-variables.css)-->
+			 <!--@css(/myfolder/css/ub-grid-system.css)-->
+			 <!--@css(/myfolder/css/mystyle.css)-->
+			 <!-- 단 3단 탬플릿 시작 -->
+			 <!-- 1. 커스텀htlml센선 추가 후 섹션택에 dan-section 클래스 추가해주세요 -->
        <section class="section dan-section">
-				<div class="flex dan-container dan4">
-					<div class="item card">
-						<div class="thumb"><img src="baefolder/images/main_banner01_pc.jpg" alt=""></div>
-						<div class="desc">Lorem.</div>
+				<!-- 2. .flex 요소를 복사해 주세요 -->
+				<div class="flex gap-5">
+					<div class="item card col-4 col-lg-5 col-md-10">
+						<div class="thumb">
+							<!-- 스마트배어 좌 배너 입력하세요 -->
+						 <!--@import(/smart-banner/shop1/smart-banner-admin-PC00003.html)-->
+						 <img src="/myfolder/images/main_banner01_pc.jpg" alt="">
+						</div>
+						<div class="desc">Lorem.</div>						
 					</div>
-					<div class="item card">
-						<div class="thumb"><img src="baefolder/images/main_banner02_pc.jpg" alt=""></div>
+					<div class="item card col-4 col-lg-5 col-md-10"> 
+						<div class="thumb">
+							<!-- 스마트배어 중 배너 입력하세요 -->
+							<!--@import(/smart-banner/shop1/smart-banner-admin-PC00004.html)-->		
+							<img src="/myfolder/images/main_banner01_pc.jpg" alt="">				
+							
+						</div>
 						<div class="desc">Lorem, ipsum dolor.</div>
 					</div>
-					<div class="item card">
-						<div class="thumb"><img src="baefolder/images/main_banner03_pc.jpg" alt=""></div>
+					<div class="item card col-4 col-lg-5 col-md-10">
+						<div class="thumb">
+							<!-- 스마트배어 우 배너 입력하세요 -->
+							<img src="/myfolder/images/main_banner01_pc.jpg" alt="">
+						<!--@import(/smart-banner/shop1/smart-banner-admin-PC00005.html)-->
+						</div>
 						<div class="desc">Lorem, ipsum.</div>
 					</div>
-					<div class="item card">
-						<div class="thumb"><img src="baefolder/images/main_banner01_pc.jpg" alt=""></div>
-						<div class="desc">Lorem, ipsum dolor.</div>
-					</div>
-				</div>
+				</div> <!-- //.flex 마감 -->
 			 </section>
+			 <!-- 단 3단 탬플릿 끝 -->
+
+      <!--다양한 단 템플릿 추가 가능 -->
+
       <!-- 여기서 작업 와료 -->
 	</div>
 </div>
