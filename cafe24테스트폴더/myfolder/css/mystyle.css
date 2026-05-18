@@ -1,0 +1,83 @@
+/* 테스트후 삭제 */
+@import url(ub-variables.css);
+.card{
+  /* background-color: #cff;
+  box-sizing: border-box;
+  border:var(--border);
+  min-height: 300px;
+  opacity: 0.5; */
+}
+.dan-section .flex {
+  /* background-color: #f00;
+  box-sizing: border-box;
+  border: 1px solid #000; */
+}
+/* 공통 */
+
+
+
+/* 단배너 CSS */
+/* 단배너 공통 */
+.dan-section{}
+.dan-section .flex > .item{
+  flex: auto;
+}
+
+.dan-section .item {
+  /* flex:none; */
+  
+  
+}
+/* 단 썸네일이 크기가 달라진ㄴ 문제떄문에 padding값 수정 문제 발생 */
+/* .dan-section .item:first-child {
+  padding-left: 0;
+  }
+  .dan-section .item:last-child {
+    padding-right: 0;
+    } */
+    /* html의 flex 컨테이너에게 .gap-으로 지정하세요. */
+    .dan-section .flex .item[class*="col-"]{
+      padding-bottom: 0;
+      padding-right: 0;
+    }
+    .dan-section .item .thumb {}
+    .dan-section .item .thumb .xans-smart-banner-admin{
+      margin-bottom: 0;
+    }
+    .dan-section .item .thumb img{}
+    .dan-section .item .desc {}
+
+    /* 1023이하에서 
+    1. dan-section 일렬로 표시되고
+       1-1 브라우저 크기가 줄어들면 줄어드는 이미짘기!!
+    2. 화면에 모바일 1.2개  col-md  -html추가
+       타블에서도 2.2.개 col-lg  : html 추가
+    3. 부드러운 스크롤링  
+       3-1 스크롤바 표시
+       3-2 css를 부드러운 스크롤링
+    */
+    @media(max-width:1024px){
+      /* .dan-section */
+      
+      .dan-section .flex {
+        width: 100%;
+        /* 3-1 */
+        /* 부드러운 스크롤링을 위한 전제 조건 */
+        overflow-x: auto;
+        /* 3-2 해결 */
+        /* 부드러운 스크롤링 css */
+        scroll-behavior: smooth;
+        /* 스크롤될 대 요소가 snap type */
+        scroll-snap-type: x manatory;
+      }
+      .dan-section .flex > .item{
+        /* 문제 1-1 해결 */
+         flex-shrink: 0;
+         /* 3-2 턴테이너와 잉템의 스크롤 snap wjdfuf */
+         scroll-snap-align: center;
+       }       
+    }
+
+    @media(max-width:768){
+
+    }

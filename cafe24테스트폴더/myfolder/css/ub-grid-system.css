@@ -5,7 +5,7 @@
 
 .container {
   max-width: var(--max-width);
-  margin: 0 auto;
+  margin:0  auto;
   padding: 0 var(--space-md);
 }
 
@@ -17,20 +17,21 @@
 /* 섹션 너비 제한용 */
 .section {
   width: var(--section-width);
-  margin: 0 auto;
+  margin-left:  auto;
+  margin-right:  auto;
 }
 
 /* 12컬럼 그리드 */
 .row {
   display: flex;
   flex-wrap: wrap;
-   margin-left: calc(var(--dan-space) * -1);
+  margin-left: calc(var(--dan-space) * -1);
   margin-right: calc(var(--dan-space) * -1);
   box-sizing: border-box;
 }
 
 [class*="col-"] {
-    padding-left: var(--dan-space);
+  padding-left: var(--dan-space);
   padding-right: var(--dan-space);
     /* padding-left: 0;
   padding-right: 0; */
@@ -276,7 +277,7 @@
 }
 
 /* 태블릿 (767px~) */
-@media (max-width: 767px) {
+@media (max-width: 768px) {
   .col-md-1 { width: 8.33%; }
   .col-md-2 { width: 16.66%; }
   .col-md-3 { width: 25%; }
